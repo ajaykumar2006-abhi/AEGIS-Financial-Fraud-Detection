@@ -1,0 +1,410 @@
+{
+  "model_name": "Logistic Regression",
+  "threshold": 0.7386674490420386,
+  "calibration": "Platt sigmoid fitted on validation log-odds; selected by validation log loss",
+  "calibration_report": {
+    "selected_method": "sigmoid",
+    "selection_rule": "lowest validation log loss, then Brier score, among ranking-preserving methods (raw, sigmoid); isotonic is reported but not selectable because its ties reduce AUC",
+    "candidates": {
+      "raw": {
+        "selected": false,
+        "probabilities": {
+          "brier": 0.027372314169820413,
+          "log_loss": 0.11354392967682364,
+          "ece": 0.07513986506139796,
+          "mean_probability": 0.080790142618892,
+          "max_probability": 0.999999
+        },
+        "threshold": 0.99997488230542,
+        "validation_metrics": {
+          "threshold": 0.99997488230542,
+          "precision": 0.9333333333333333,
+          "recall": 0.7368421052631579,
+          "f1": 0.8235294117647058,
+          "roc_auc": 0.9765673779703969,
+          "pr_auc": 0.8270354973013513,
+          "true_positive": 42,
+          "false_positive": 3,
+          "true_negative": 10028,
+          "false_negative": 15,
+          "flagged": 45,
+          "support": 10088
+        }
+      },
+      "sigmoid": {
+        "selected": true,
+        "probabilities": {
+          "brier": 0.001746398768221087,
+          "log_loss": 0.009320854642647772,
+          "ece": 0.0004994828772673381,
+          "mean_probability": 0.0057285091770835584,
+          "max_probability": 0.9499881744082237
+        },
+        "threshold": 0.7386674490420386,
+        "validation_metrics": {
+          "threshold": 0.7386674490420386,
+          "precision": 0.9333333333333333,
+          "recall": 0.7368421052631579,
+          "f1": 0.8235294117647058,
+          "roc_auc": 0.9765673779703969,
+          "pr_auc": 0.8270354973013513,
+          "true_positive": 42,
+          "false_positive": 3,
+          "true_negative": 10028,
+          "false_negative": 15,
+          "flagged": 45,
+          "support": 10088
+        }
+      },
+      "isotonic": {
+        "selected": false,
+        "probabilities": {
+          "brier": 0.0015261922735401964,
+          "log_loss": 0.007928095195398685,
+          "ece": 6.148889770012905e-07,
+          "mean_probability": 0.005650884912767644,
+          "max_probability": 0.999999
+        },
+        "threshold": 0.5714285714285714,
+        "validation_metrics": {
+          "threshold": 0.5714285714285714,
+          "precision": 0.9333333333333333,
+          "recall": 0.7368421052631579,
+          "f1": 0.8235294117647058,
+          "roc_auc": 0.9809843869968011,
+          "pr_auc": 0.8257420865570939,
+          "true_positive": 42,
+          "false_positive": 3,
+          "true_negative": 10028,
+          "false_negative": 15,
+          "flagged": 45,
+          "support": 10088
+        }
+      }
+    },
+    "validation_probabilities": {
+      "brier": 0.001746398768221087,
+      "log_loss": 0.009320854642647772,
+      "ece": 0.0004994828772673381,
+      "mean_probability": 0.0057285091770835584,
+      "max_probability": 0.9499881744082237
+    },
+    "test_probabilities": {
+      "brier": 0.0020009119363832827,
+      "log_loss": 0.010483462476454314,
+      "ece": 0.0010159441293558886,
+      "mean_probability": 0.006711197665843678,
+      "max_probability": 0.9499881744082237
+    },
+    "validation_reliability": [
+      {
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "count": 10033,
+        "mean_predicted": 0.0012084955602193225,
+        "observed_rate": 0.0012957241104355627
+      },
+      {
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "count": 4,
+        "mean_predicted": 0.13400078199264853,
+        "observed_rate": 0.0
+      },
+      {
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "count": 1,
+        "mean_predicted": 0.2241257607794289,
+        "observed_rate": 0.0
+      },
+      {
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "count": 1,
+        "mean_predicted": 0.3545758644691483,
+        "observed_rate": 1.0
+      },
+      {
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "count": 0,
+        "mean_predicted": null,
+        "observed_rate": null
+      },
+      {
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "count": 1,
+        "mean_predicted": 0.53631365659676,
+        "observed_rate": 1.0
+      },
+      {
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "count": 1,
+        "mean_predicted": 0.6697545537883969,
+        "observed_rate": 0.0
+      },
+      {
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "count": 5,
+        "mean_predicted": 0.7539716082189915,
+        "observed_rate": 0.6
+      },
+      {
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "count": 2,
+        "mean_predicted": 0.8571252192562713,
+        "observed_rate": 0.5
+      },
+      {
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "count": 40,
+        "mean_predicted": 0.946487079488166,
+        "observed_rate": 0.95
+      }
+    ],
+    "test_reliability": [
+      {
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "count": 10020,
+        "mean_predicted": 0.0012766139296079332,
+        "observed_rate": 0.0014970059880239522
+      },
+      {
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "count": 6,
+        "mean_predicted": 0.15575890037247866,
+        "observed_rate": 0.3333333333333333
+      },
+      {
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "count": 2,
+        "mean_predicted": 0.27220447744689946,
+        "observed_rate": 0.5
+      },
+      {
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "count": 1,
+        "mean_predicted": 0.3281377716737452,
+        "observed_rate": 1.0
+      },
+      {
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "count": 1,
+        "mean_predicted": 0.4949529478456976,
+        "observed_rate": 1.0
+      },
+      {
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "count": 1,
+        "mean_predicted": 0.5640227136208793,
+        "observed_rate": 0.0
+      },
+      {
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "count": 5,
+        "mean_predicted": 0.6376632476866955,
+        "observed_rate": 0.8
+      },
+      {
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "count": 2,
+        "mean_predicted": 0.7588495327433906,
+        "observed_rate": 0.5
+      },
+      {
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "count": 1,
+        "mean_predicted": 0.8939814358789613,
+        "observed_rate": 0.0
+      },
+      {
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "count": 49,
+        "mean_predicted": 0.9478534275161498,
+        "observed_rate": 1.0
+      }
+    ],
+    "max_probability_gain": {
+      "previous_method": "Platt scaling fitted on raw probabilities",
+      "previous_max_test_probability": 0.346608,
+      "current_max_test_probability": 0.9499881744082237
+    }
+  },
+  "metrics": {
+    "threshold": 0.7386674490420386,
+    "precision": 0.9615384615384616,
+    "recall": 0.6756756756756757,
+    "f1": 0.7936507936507936,
+    "roc_auc": 0.9809955251836618,
+    "pr_auc": 0.8556262557544028,
+    "true_positive": 50,
+    "false_positive": 2,
+    "true_negative": 10012,
+    "false_negative": 24,
+    "flagged": 52,
+    "support": 10088
+  },
+  "validation_metrics": {
+    "threshold": 0.7386674490420386,
+    "precision": 0.9333333333333333,
+    "recall": 0.7368421052631579,
+    "f1": 0.8235294117647058,
+    "roc_auc": 0.9765673779703969,
+    "pr_auc": 0.8270354973013513,
+    "true_positive": 42,
+    "false_positive": 3,
+    "true_negative": 10028,
+    "false_negative": 15,
+    "flagged": 45,
+    "support": 10088
+  },
+  "comparison": {
+    "Logistic Regression": {
+      "validation": {
+        "threshold": 0.7386674490420386,
+        "precision": 0.9333333333333333,
+        "recall": 0.7368421052631579,
+        "f1": 0.8235294117647058,
+        "roc_auc": 0.9765673779703969,
+        "pr_auc": 0.8270354973013513,
+        "true_positive": 42,
+        "false_positive": 3,
+        "true_negative": 10028,
+        "false_negative": 15,
+        "flagged": 45,
+        "support": 10088
+      },
+      "validation_threshold": 0.7386674490420386,
+      "calibration": "sigmoid",
+      "test_at_selected_threshold": {
+        "threshold": 0.7386674490420386,
+        "precision": 0.9615384615384616,
+        "recall": 0.6756756756756757,
+        "f1": 0.7936507936507936,
+        "roc_auc": 0.9809955251836618,
+        "pr_auc": 0.8556262557544028,
+        "true_positive": 50,
+        "false_positive": 2,
+        "true_negative": 10012,
+        "false_negative": 24,
+        "flagged": 52,
+        "support": 10088
+      },
+      "test_pr_auc": 0.8556262557544028,
+      "raw_validation_pr_auc": 0.8270354973013513
+    },
+    "XGBoost": {
+      "validation": {
+        "threshold": 0.3825574446178746,
+        "precision": 0.9361702127659575,
+        "recall": 0.7719298245614035,
+        "f1": 0.8461538461538461,
+        "roc_auc": 0.9753151196204047,
+        "pr_auc": 0.8249697543989143,
+        "true_positive": 44,
+        "false_positive": 3,
+        "true_negative": 10028,
+        "false_negative": 13,
+        "flagged": 47,
+        "support": 10088
+      },
+      "validation_threshold": 0.3825574446178746,
+      "calibration": "sigmoid",
+      "test_at_selected_threshold": {
+        "threshold": 0.7386674490420386,
+        "precision": 0.9629629629629629,
+        "recall": 0.7027027027027027,
+        "f1": 0.8125,
+        "roc_auc": 0.9810130681910191,
+        "pr_auc": 0.850805540705171,
+        "true_positive": 52,
+        "false_positive": 2,
+        "true_negative": 10012,
+        "false_negative": 22,
+        "flagged": 54,
+        "support": 10088
+      },
+      "test_pr_auc": 0.850805540705171,
+      "raw_validation_pr_auc": 0.8249697543989143
+    }
+  },
+  "split": {
+    "train_rows": 30263,
+    "validation_rows": 10088,
+    "test_rows": 10088,
+    "train_fraud": 342,
+    "validation_fraud": 57,
+    "test_fraud": 74,
+    "train_end_time_hours": 33.38777777777778,
+    "validation_end_time_hours": 40.39111111111111
+  },
+  "dataset": {
+    "original_rows": 50492,
+    "valid_rows": 50439,
+    "removed_missing": 0,
+    "removed_duplicates": 53,
+    "removed_invalid_numeric": 0,
+    "removed_invalid_business": 0,
+    "removed_total": 53,
+    "fraud_count": 473,
+    "fraud_rate": 0.00937766410912191,
+    "time_min_hours": 0.0,
+    "time_max_hours": 47.99638888888889
+  },
+  "seed": 42,
+  "features": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount_scaled",
+    "Time_scaled",
+    "Hour_sin",
+    "Hour_cos",
+    "LogAmount_scaled",
+    "Amount_deviation"
+  ],
+  "threshold_selection": "maximum F1 on the calibrated chronological validation partition",
+  "calibration_selection": "lowest validation log loss, then Brier score",
+  "test_evaluation": "held-out final 20%, evaluated after model selection"
+}
